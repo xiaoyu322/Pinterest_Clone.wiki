@@ -6,14 +6,13 @@ Shareterest, a Pinterest clone, is an image sharing and social media service des
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (save & like images)
 ## 3. Image boards and pins (08/21/2020, 2 days)
-  * Users can explore image boards.
-  * Logged in users can create new images and pins.
-  * Logged in users can edit and delete existing images and pins.
+  * Logged in users can create image boards.
+  * Logged in users can create new pins(within or without boards).
+  * Logged in users can edit and delete existing pins.
 ## 4. Follows (08/23/2020, 2 days)
-  * Logged in users can follow other users. 
-  * Logged in users can view his followed users' images. 
-  * Logged in users can unfollow other users. 
+  * Logged in users can follow/unfollow other users. 
+  * Users can view other users' pins/boards. 
 ## Discover feed on home page (08/25/2020, 2 days)
-  * Users can search keywords of pins to discover images on home page. 
-  * Users can search by author names. 
+  * Users can search keywords of boards/pins to discover images on home page. 
+  * Users can search by user names. 
 ## Production README
