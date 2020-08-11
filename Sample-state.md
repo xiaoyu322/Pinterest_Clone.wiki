@@ -1,3 +1,4 @@
+```
 {
   entities: {
     pins: {
@@ -16,32 +17,32 @@
       11: {
         id: 11,
         username: "orca",
-        email: "orca111@mail.com"      
+        email: "orca111@mail.com"
       },
       12: {
         id: 12,
         username: "whale",
-        email: "whale222@mail.com"      
+        email: "whale222@mail.com"
       },
     },
     boards: {
-      1:{
-       id: 1,
-       authorId: 11, 
+      1: {
+        id: 1,
+        authorId: 11, 
       },
-      12:{
-       id: 12,
-       authorId: 12, 
+      12: {
+        id: 12,
+        authorId: 12, 
       },
     },
     tags: {
-      1:{
-       id: 1,
-       tag_name: "haircut", 
+      1: {
+        id: 1,
+        tag_name: "haircut", 
       },
-      2:{
-       id: 2,
-       tag_name: "makeup", 
+      2: {
+        id: 2,
+        tag_name: "makeup", 
       },
     },
   },
@@ -51,3 +52,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
