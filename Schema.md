@@ -19,39 +19,41 @@
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
-| author_id     | integer | not null, primary key |
-| board_id      | string      |   |
+| author_id     | integer | not null, indexed, unique |
 | created_at | datetime      |    not null|
 | updated_at | datetime      |    not null|
+
+* index on author_id, unique: true
 
 ## `Boards`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
-| author_id      | string      | not null, primary key  |
+| author_id      | integer      | not null, indexed, unique |
+| title      | string      | not null |
 | created_at | datetime      |    not null|
 | updated_at | datetime      |    not null|
+
+* index on author_id, unique: true
 
 ## `Follows`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
-| user_id      | integer | not null |
-| follower_id      | integer      | not null  |
+| user_id      | integer | not null, indexed, unique |
+| follower_id      | integer      | not null, indexed, unique  |
 | created_at | datetime      |    not null|
 | updated_at | datetime      |    not null|
 
-## `Tags`
-| **column name**        | **data type**        | **details**  |
-| ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| tag_name      | string | not null |
-| created_at | datetime      |    not null|
-| updated_at | datetime      |    not null|
+* index on user_id, unique: true
+* index on follower_id, unique: true
 
-## `Tags-pins`
+## `board-pins`
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
-| tag_id      | integer | not null |
-| pin_id      | integer | not null | 
+| board_id      | integer | not null, indexed |
+| pin_id      | integer | not null, indexed | 
+
+* index on board_id, unique: true
+* index on pin_id, unique: true
