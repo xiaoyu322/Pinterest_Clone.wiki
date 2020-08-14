@@ -12,19 +12,19 @@ The following routes, defined in App, will render components after NavBar.
 * `/signup`
   * `SessionForm`
 * `feed`
-  * `pinIndex`
-    * `pinIndexItem` 
+  * `PinIndex`
+    * `PinIndexItem` 
 * `/users/:userId`
-  * `profileComponent`
-  * `pinIndex` 
-    * `pinIndexItem`
-  * `boardIndex`
-    * `boardIndexItem`
+  * `ProfileComponent`
+  * `PinIndex` 
+    * `PinIndexItem`
+  * `BoardIndex`
+    * `BoardIndexItem`
 * `/pins/new`
-  * `pinForm`
+  * `PinForm`
 * `/pins/:pinsId`
-  * `pinShow`
+  * `PinShow`
 * `/boards/new`
-  * `boardForm`
+  * `BoardForm`
 * `/boards/:boardId`
-  * `boardShow`
+  * `BoardShow`
