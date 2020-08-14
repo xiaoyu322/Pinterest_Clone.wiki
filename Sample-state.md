@@ -5,12 +5,10 @@
       1: {
         id: 1,
         authorId: 11,
-        boardId: 1,
       },
       2: {
         id: 2,
         authorId: 12,
-        boardId: 12,
       },
     },
     users: {
@@ -29,20 +27,12 @@
       1: {
         id: 1,
         authorId: 11, 
+        title: 'Ocean'
       },
       12: {
         id: 12,
         authorId: 12, 
-      },
-    },
-    tags: {
-      1: {
-        id: 1,
-        tagName: "haircut", 
-      },
-      2: {
-        id: 2,
-        tagName: "makeup", 
+        title: 'Sky'
       },
     },
   },
