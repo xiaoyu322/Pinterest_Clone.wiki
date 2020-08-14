@@ -12,12 +12,14 @@
 
   ### `pins` 
   * `POST /api/pins` - user can create a pin
+  * `GET/api/pins` - return all pins
   * `GET /api/pins/:id` - returns a pin
   * `DELETE /api/pins` - user can delete a pin
 
   ### `boards` 
   * `POST /api/boards` - user can create boards
   * `GET /api/boards/:id` - returns a board
+  * `GET /api/users/:board_id` - return a user's all boards
   * `DELETE /api/boards` - user can create boards
 
   ### `follows` 
