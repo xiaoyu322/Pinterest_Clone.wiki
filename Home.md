@@ -1,4 +1,4 @@
-Welcome to the Pinterest_Clone wiki!
+## Welcome to the Pinterest_Clone wiki!
 
 Heroku Link: https://dashboard.heroku.com/apps/pinshare-xiao/deploy/heroku-git
 
