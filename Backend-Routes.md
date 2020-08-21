@@ -19,7 +19,7 @@
   ### `boards` 
   * `POST /api/boards` - user can create boards
   * `GET /api/boards/:id` - returns a board
-  * `GET /api/users/:board_id` - return a user's all boards
+  * `GET /api/users/:user_id/boards` - return a user's all boards
   * `DELETE /api/boards` - user can create boards
 
   ### `follows` 
