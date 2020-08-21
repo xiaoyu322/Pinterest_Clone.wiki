@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
@@ -14,7 +14,7 @@
 * index on email, unique: true 
 * index on session_token, unique: true 
 
-## `Pins`
+## `pins`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
@@ -25,7 +25,7 @@
 
 * index on author_id, unique: true
 
-## `Boards`
+## `boards`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
@@ -37,7 +37,7 @@
 
 * index on author_id, unique: true
 
-## `Follows`
+## `follows`
 
 | **column name**        | **data type**        | **details**  |
 | ------------- |:-------------:| -----:|
